@@ -37,22 +37,22 @@ Total: **85,565** lines of code across **843** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 21,798 · **Forks**: 1,129 · **Open issues**: 445 · **Contributors**: 96
+- **Stars**: 21,821 · **Forks**: 1,136 · **Open issues**: 445 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 666 · **Open PRs**: 32 · **Closed issues**: 291 · **Open issues**: 154 · **Commits**: 955
+- **Releases**: 94 · **Merged PRs**: 666 · **Open PRs**: 33 · **Closed issues**: 291 · **Open issues**: 154 · **Commits**: 955
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 7 | 0 | 2 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 9 | 0 | 3 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 11 | 1 | 5 | 0 |
-| 360d | 2026-01-03 | 0 | 1 | 13 | 1 | 6 | 0 |
-| last720d | 2025-01-08 | 1 | 10 | 23 | 9 | 44 | 13 |
+| 30d | 2026-11-30 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 8 | 0 | 2 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 10 | 0 | 3 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 12 | 1 | 5 | 0 |
+| 360d | 2026-01-04 | 0 | 1 | 14 | 1 | 6 | 1 |
+| last720d | 2025-01-09 | 1 | 10 | 24 | 9 | 44 | 13 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for motion-canvas lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:15:40Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:36:09Z._
